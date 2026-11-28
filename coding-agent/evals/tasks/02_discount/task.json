@@ -1,0 +1,1 @@
+{"prompt": "Fix the discount calculation bug so all tests pass.", "test_cmd": "pytest -q", "max_turns": 25}

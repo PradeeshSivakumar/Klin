@@ -1,0 +1,50 @@
+[
+  {
+    "name": "01_paginate",
+    "passed": true,
+    "seconds": 0.01,
+    "error": ""
+  },
+  {
+    "name": "02_discount",
+    "passed": true,
+    "seconds": 0.0,
+    "error": ""
+  },
+  {
+    "name": "03_slugify",
+    "passed": true,
+    "seconds": 0.01,
+    "error": ""
+  },
+  {
+    "name": "04_verbose_flag",
+    "passed": true,
+    "seconds": 0.01,
+    "error": ""
+  },
+  {
+    "name": "05_import_fix",
+    "passed": true,
+    "seconds": 0.01,
+    "error": ""
+  },
+  {
+    "name": "06_refactor",
+    "passed": true,
+    "seconds": 0.0,
+    "error": ""
+  },
+  {
+    "name": "07_traceback",
+    "passed": true,
+    "seconds": 0.0,
+    "error": ""
+  },
+  {
+    "name": "08_write_tests",
+    "passed": true,
+    "seconds": 0.0,
+    "error": ""
+  }
+]

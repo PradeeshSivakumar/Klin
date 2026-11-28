@@ -1,0 +1,1 @@
+{"prompt": "Rename compute_tax to calculate_tax across the repo.", "test_cmd": "pytest -q", "max_turns": 25}

@@ -1,0 +1,1 @@
+{"prompt": "Add a --verbose flag to cli.py so all tests pass.", "test_cmd": "pytest -q", "max_turns": 25}

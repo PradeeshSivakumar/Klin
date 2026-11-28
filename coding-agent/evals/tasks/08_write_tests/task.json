@@ -1,0 +1,1 @@
+{"prompt": "Write pytest tests for math_ops.py in test_math_ops.py.", "test_cmd": "pytest -q", "max_turns": 25}

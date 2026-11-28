@@ -1,0 +1,1 @@
+{"prompt": "Fix the broken import after helpers.py was renamed to utils.py.", "test_cmd": "pytest -q", "max_turns": 25}
