@@ -11,8 +11,5 @@ __pycache__/
 # Environment variables
 .env
 
-# Forge
-.forge/
-
 # Planning folder
 planning/
