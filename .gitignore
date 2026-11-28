@@ -1,8 +1,18 @@
-﻿venv/
+﻿# Python virtual environments
+venv/
 .venv/
+
+# Python cache
 __pycache__/
 *.pyc
 *.egg-info/
 .pytest_cache/
+
+# Environment variables
 .env
+
+# Forge
 .forge/
+
+# Planning folder
+planning/
